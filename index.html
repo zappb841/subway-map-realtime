@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title> NYC Subway </title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main id="map-container"></main>
+
+  <div id="search-box">
+    <h1 id="title"> Next Train </h1>
+
+    <p class="label"> Line </p>
+    <div id="line-container">
+      <button class="line" route="A"> A </button>
+      <button class="line" route="C"> C </button>
+      <button class="line" route="E"> E </button>
+      <button class="line" route="1"> 1 </button>
+      <button class="line" route="2"> 2 </button>
+      <button class="line" route="3"> 3 </button>
+      <button class="line" route="B"> B </button>
+      <button class="line" route="D"> D </button>
+      <button class="line" route="F"> F </button>
+      <button class="line" route="M"> M </button>
+      <button class="line" route="J"> J </button>
+      <button class="line" route="Z"> Z </button>
+      <button class="line" route="N"> N </button>
+      <button class="line" route="Q"> Q </button>
+      <button class="line" route="R"> R </button>
+      <button class="line" route="W"> W </button>
+      <button class="line" route="G"> G </button>
+      <button class="line" route="L"> L </button>
+      <button class="line" route="4"> 4 </button>
+      <button class="line" route="5"> 5 </button>
+      <button class="line" route="6"> 6 </button>
+      <button class="line" route="7"> 7 </button>
+    </div>
+
+    <p class="label"> Direction </p>
+    <div id="direction-container">
+      <button class="direction" data-dir="N"> Uptown </button>
+      <button class="direction" data-dir="S"> Downtown </button>
+    </div>
+
+    <p class="label"> Station </p>
+    <select id="station">
+      <option value="">select a line first</option>
+    </select>
+
+    <button id="search"> Search </button>
+
+    <div id="results"></div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
